@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "CleanSwipe",
+    "slug": "cleanswipe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cleanswipe.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Cette application a besoin d'accéder à vos photos pour vous aider à nettoyer votre galerie.",
+        "NSPhotoLibraryAddUsageDescription": "Cette application a besoin d'accéder à vos photos pour vous aider à nettoyer votre galerie."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.cleanswipe.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "L'application a besoin d'accéder à vos photos."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "L'application a besoin d'accéder à vos photos.",
+          "savePhotosPermission": "L'application a besoin d'accéder à vos photos."
+        }
+      ]
+    ],
+    "scheme": "cleanswipe"
+  }
+}
+
